@@ -21,6 +21,9 @@ oh-my-tools
 ├── powerline
 │   ├── fonts.tar.xz
 │   └── powerline_status-2.8.4b3-py3-none-any.whl
+├── powerline-go
+│   ├── powerline-go-v1.25-6b.tar.xz
+│   └── powerline-go-v1.25-8a.tar.xz
 ├── ranger
 │   └── ranger_fm-1.9.4-py3-none-any.whl
 ├── README.md
